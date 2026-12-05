@@ -1,0 +1,9 @@
+Build and submit the make.fun entry for competition news-image-20261205 ("Sum up 5 December's world news in one image", pot $100, FREE entry, entries close 7 Dec 2026 07:00 WIB, result 21 Dec). Competition opened 5 Dec 2026 07:00 WIB. Build in this session, starting after opening.
+
+Full brief: ~/workspace/makefun/news-image-20261205/HANDOVER.md
+Kit: ~/workspace/makefun/news-image-20261205-kit/
+Account: @wenyah, wallet r9VmDxg7ZHhS5zs2Pa6ANXjTthUVJLYkXBWhWNgVLXy. GitHub: 0x697.
+
+Entry: one 1024x1024 PNG summing up Saturday 5 December 2026 in 42 dated stories across 6 continents, drawn with Pillow by draw_news.py authored in-session; masthead "SATURDAY 5 DECEMBER 2026", 3 drawn lead scenes (F-16 down near Hormuz, Kyiv mall hit, Fujian tunnel fire), dot-grid world map with 12 numbered pins, 2-column story list. main.py (stdlib only) copies entry.png to the output path, deterministic, no network.
+
+Steps: gather 5 Dec world news live (40+ verified stories, 9+ regions); draw the image in-session; verify PNG <=1 MiB, 1024x1024, and two-run byte-identical output; create public GitHub repo 0x697/news-image-20261205 after opening, commit, push; bundle transcripts (explicit --session + --no-discover); run kit check until it passes; submit via kit CLI. Audit gate: dev grade must clear ~0.98 (rank-50 paid line on the live board is ~0.986); if below the line, hold and report slug + score vs line + gap.
